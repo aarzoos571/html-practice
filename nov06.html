@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <!-- <p id="demo"></p> -->
+    <!-- <script>
+      var day=parseInt(prompt("enter the day value"));
+      var dayname;
+      switch(day){
+        case 1:
+          dayname="Sunday";
+          break;
+        case 2:
+          dayname="Monday";
+          break;
+        case 3:
+          dayname="Tuesday";
+          break;
+        case 4:
+          dayname="Wednesday";
+          break;
+        case 5:
+          dayname="Thursday";
+          break;
+        case 6:
+          dayname="Friday";
+          break;
+        case 7:
+          dayname="Saturday";
+          break;
+        
+        default:
+          dayname="Invalid day value";
+          break;
+      }
+
+      document.getElementById("demo").innerHTML = dayname;
+
+    </script> -->
+    <p id="demo"></p>
+    <script>
+
+        let i=0;
+        let result="";
+        for(i=1;i<=11;i++){
+            if(i==4){
+                continue;
+            }
+            result += (2*i)+"<br>"
+        }
+        document.write(result);
+    </script>
+</body>
+</html>

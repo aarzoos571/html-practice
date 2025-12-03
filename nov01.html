@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+   <script>
+      var num=3n;
+     // console.log("this is my new number " + num);
+    console.log(typeof num);  //bigint data type(new data type in js)(it explaines the interger value more larger)
+    </script>
+</head>
+<body>
+  <!-- <p id="demo"></p> -->
+  <!-- <script> -->
+    <!-- var age=16;
+    if(age>18){
+      document.getElementById("demo").innerHTML="You are eligible to vote."
+    }else{
+      document.getElementById("demo").innerHTML="You are not eligible to vote."
+    } -->
+  <!-- </script> -->
+
+  <p id="eldest"></p>
+    <script>
+    // Add a fifth person and compute who is the eldest.
+    const people = [
+      { name: 'person1', age: 20 },
+      { name: 'person2', age: 16 },
+      { name: 'person3', age: 10 },
+      { name: 'person4', age: 27 },
+      { name: 'person5', age: 30 } // newly added person
+    ];
+
+    // Find the maximum age
+    const maxAge = Math.max(...people.map(p => p.age));
+
+    // Collect all people who have the maximum age (handles ties)
+    const eldestPeople = people.filter(p => p.age === maxAge).map(p => p.name);
+
+    let result;
+    if (eldestPeople.length === 1) {
+      result = `${eldestPeople[0]} is the eldest (age ${maxAge}).`;
+    } else {
+      result = `${eldestPeople.join(', ')} are the eldest (age ${maxAge}).`;
+    }
+
+    document.getElementById('eldest').innerHTML = result;
+    </script>
+     <p id="demo"></p>
+    <script>
+      var day = parseInt(prompt("enter the day value"), 10);
+      var dayname;
+      switch(day){
+        case 1:
+          dayname="Sunday";
+          break;
+        case 2:
+          dayname="Monday";
+          break;
+        case 3:
+          dayname="Tuesday";
+          break;
+        case 4:
+          dayname="Wednesday";
+          break;
+        case 5:
+          dayname="Thursday";
+          break;
+        case 6:
+          dayname="Friday";
+          break;
+        case 7:
+          dayname="Saturday";
+          break;
+        
+        default:
+          dayname="Invalid day value";
+          break;
+      }
+
+      document.getElementById("demo").innerHTML = dayname;
+
+    </script>
+
+   
+</body>
+</html>

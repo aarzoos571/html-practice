@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Marks Table Poster</title>
+    <style>
+        :root {
+            --paper-width: 760px;
+            --frame-radius: 26px;
+            --outer-stroke: 6px;
+            --inner-dash-gap: 6px;
+            --gutter: 26px;
+            --accent: #222;
+            --muted: #666;
+            --bg: #fff;
+            --paper-bg: #fbfbfb;
+            --table-border: #222;
+        }
+
+        body {
+            margin: 40px;
+            font-family: "Georgia", "Times New Roman", serif;
+            background: #f1f2f4;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 85vh;
+        }
+
+        .poster {
+            width: var(--paper-width);
+            background: linear-gradient(180deg, var(--paper-bg), #ffffff 60%);
+            padding: 36px;
+            border-radius: calc(var(--frame-radius) + 8px);
+            box-shadow: 0 10px 30px rgba(20, 20, 20, 0.12);
+            position: relative;
+            box-sizing: border-box;
+        }
+
+      
+        .poster::before {
+            content: "";
+            position: absolute;
+            inset: 6px;
+            border-radius: var(--frame-radius);
+            border: var(--outer-stroke) solid var(--accent);
+            pointer-events: none;
+        }
+
+    
+        .poster::after {
+            content: "";
+            position: absolute;
+            inset: 26px;
+            border-radius: calc(var(--frame-radius) - 12px);
+            border: 4px dotted var(--muted);
+            pointer-events: none;
+        }
+
+        .poster-inner {
+            position: relative;
+            padding: 36px 32px;
+            background: transparent;
+            border-radius: calc(var(--frame-radius) - 18px);
+        }
+
+   
+        .title {
+            width: 60%;
+            margin: 0 auto 22px;
+            text-align: center;
+            padding: 14px 18px;
+            border: 2px solid var(--muted);
+            border-radius: 8px;
+            font-size: 28px;
+            font-weight: 600;
+            color: var(--accent);
+            background: rgba(255, 255, 255, 0.6);
+            box-shadow: 0 2px 0 rgba(0, 0, 0, 0.03) inset;
+        }
+
+        
+        .table-frame {
+            margin: 16px auto 0;
+            padding: 20px;
+            border-radius: 12px;
+            border: 2px dashed var(--muted);
+            background: rgba(255, 255, 255, 0.85);
+        }
+
+      
+        table.marks {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            font-family: "Arial", sans-serif;
+            color: var(--accent);
+        }
+
+    
+        table.marks thead th {
+            text-align: center;
+            padding: 12px 6px;
+            font-size: 16px;
+            font-weight: 700;
+            border-bottom: 3px double var(--table-border);
+            background: transparent;
+        }
+
+    
+        table.marks tbody td {
+            padding: 18px 8px;
+            text-align: center;
+            font-size: 15px;
+            vertical-align: middle;
+            border-right: 3px solid transparent;
+           
+        }
+
+        
+        table.marks tbody td.name {
+            text-align: left;
+            padding-left: 18px;
+            font-weight: 600;
+        }
+
+     
+        table.marks th:nth-child(1),
+        table.marks td:nth-child(1) {
+            border-right: 6px solid #0e0e0e;
+        }
+
+        table.marks th:nth-child(2),
+        table.marks td:nth-child(2) {
+            border-right: 6px solid #0e0e0e;
+        }
+
+        table.marks th:nth-child(3),
+        table.marks td:nth-child(3) {
+            border-right: 6px solid #0e0e0e;
+        }
+
+    
+        table.marks tbody tr:nth-child(odd) {
+            background: rgba(0, 0, 0, 0.02);
+        }
+
+      
+        table.marks td+td {
+         
+        }
+
+    
+        .credits {
+            margin-top: 14px;
+            text-align: right;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        @media (max-width:900px) {
+            :root {
+                --paper-width: 92vw;
+            }
+
+            .title {
+                width: 80%;
+                font-size: 20px;
+            }
+
+            table.marks thead th {
+                font-size: 14px;
+            }
+
+            table.marks tbody td {
+                padding: 12px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="poster" role="region" aria-label="Marks table poster">
+        <div class="poster-inner">
+            <div class="title">Marks table</div>
+
+            <div class="table-frame">
+                <table class="marks" aria-describedby="marks-desc">
+                    <thead>
+                        <tr>
+                            <th>Student</th>
+                            <th>Maths</th>
+                            <th>Physics</th>
+                            <th>Computer Science</th>
+                        </tr>
+                    </thead>
+                    <tbody id="marks-desc">
+                        <tr>
+                            <td class="name">ayush bangali</td>
+                            <td>81</td>
+                            <td>73</td>
+                            <td>87</td>
+                        </tr>
+                        <tr>
+                            <td class="name">Tarun kumari</td>
+                            <td>89</td>
+                            <td>82</td>
+                            <td>97</td>
+                        </tr>
+                        <tr>
+                            <td class="name">aditya ji</td>
+                            <td>71</td>
+                            <td>52</td>
+                            <td>45</td>
+                        </tr>
+                        <tr>
+                            <td class="name">lakshay legend</td>
+                            <td>88</td>
+                            <td>45</td>
+                            <td>01</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+        </div>
+    </div>
+
+</body>
+
+</html>

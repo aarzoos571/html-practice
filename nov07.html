@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <p id="demo"></p>
+    <script>
+        let i=1;
+        let result="";
+        while(i<=10){                       // changed for to while
+            result +=(2*i)+"<br>";
+            i++;
+        }
+        document.write(result);
+    </script> -->
+    <!-- <p id="demo"></p>
+    <script>
+        let i=1;
+        let result="";
+        do{
+            result +=(2*i)+"<br>";             // changed while to do while
+            i++;
+        }while(i<=10)
+        document.write(result);
+    </script> -->
+    <!-- <p id="demo"></p>
+        <script>
+        let num=Math.random();                  // random number between 0 and 1
+        let result="";
+        if(num<0.5){
+           result="the number is less than 0.5<br>";  
+        } else if(num>0.5){
+            result="the number is greater than 0.5<br>";
+        } else{
+            result="the number is exactly 0.5<br>";
+        }
+        document.getElementById("demo").innerHTML=result+"<br>"+"the number is: "+num;
+    </script> -->
+    <!-- <p id="demo"></p>
+    <script>
+        let response=confirm("Are you sure you don't want to play?");  // true or false//confirm box
+        if(response==true){
+           alert("User doesn't want to play");       //using alert box
+        } else{
+            alert("User wants to play");
+        }
+    </script> -->
+    <!-- <p id="demo"></p>
+    <script>
+        let name ={
+            firstName: "Damon",
+            lastName: "salvatore",
+        }
+        name.number=123;               // adding new property to object
+        console.log(name["firstName"]);
+    </script> -->
+
+    <!-- <p id="demo"></p>
+    <script>
+        let name ={
+            firstName: "billu",
+            lastName: "badmass",
+            marks:{                                 //using object inside object
+                science: 90,
+                math: 95,
+                english: 85,
+                hindi: 80,
+                cse326: 100,
+                ece249: 98,
+                phy101: 92,
+                french: 89,
+                german: 87,
+                chinese: 88
+
+            }
+        }
+        console.log(name.marks.german);
+    </script> -->
+    <!-- <p id="demo"></p>
+     <script>
+        let name ={
+            firstName: "billu",
+            lastName: "badmass",
+            fullname:function(){
+                return this.firstName+" "+this.lastName
+            }
+        }
+        console.log(name.fullname());
+    </script> -->
+        <!-- <p id="demo"></p>          //
+        <script>    
+            let no={
+                a:5,
+                b:20,
+                add:function(){
+                    return this.a+this.b;
+                },
+                sub:function(){
+                    return this.a-this.b;
+                },
+                mul:function(){
+                    return this.a*this.b;
+                },
+                div:function(){
+                    return this.a/this.b;
+                
+                }
+            }
+            console.log(no.add());
+            console.log(no.sub());
+            console.log(no.mul());
+            console.log(no.div());
+        </script> -->
+
+</body>
+</html>
